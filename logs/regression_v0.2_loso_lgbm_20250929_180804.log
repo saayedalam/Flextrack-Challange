@@ -1,0 +1,10 @@
+[2025-09-29 18:08:04,190] INFO - RUN_ID: regression_v0.2_loso_lgbm_20250929_180804
+[2025-09-29 18:08:04,192] INFO - SEED: 2025
+[2025-09-29 18:08:04,193] INFO - Key paths:
+[2025-09-29 18:08:04,194] INFO -   - Train CSV: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/data/raw/flextrack-training-data-v0.2.csv
+[2025-09-29 18:08:04,194] INFO -   - Public Test CSV: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/data/raw/flextrack-public-test-data-v0.2.csv
+[2025-09-29 18:08:04,195] INFO -   - Random Prediction CSV: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/data/raw/flextrack-random-prediction-data-v0.2.csv
+[2025-09-29 18:08:04,196] INFO -   - Submissions dir: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/submissions
+[2025-09-29 18:08:04,196] INFO -   - Artifacts dir: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/artifacts
+[2025-09-29 18:08:04,197] INFO -   - OOF dir: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/oof
+[2025-09-29 18:08:04,198] INFO -   - Logs dir: /Users/saayedalam/Documents/data_portfolio/flextrack-challenge/logs
